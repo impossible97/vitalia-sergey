@@ -207,7 +207,7 @@ section{position:relative;min-height:100svh;display:flex;flex-direction:column;j
 .dt p{margin:0}
 .dt+.dt::before{content:"";display:block;width:46px;height:1px;background:var(--gold);margin:0 auto 26px}
 .host{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.host[hidden]{display:none}
+.host[hidden],.host .btn[hidden]{display:none}
 </style>
 <section id="details" class="wave">
   <img class="bg" src="img/pearl.jpg" alt="" loading="lazy">
@@ -321,7 +321,7 @@ const CONFIG = {
   map: "https://yandex.ru/maps/?text=" + encodeURIComponent("Санкт-Петербург, посёлок Комарово, Приморское шоссе, 452А"),
   host: {
     name: "Роману",
-    telegram: "@ROMAN_JAOSHVILI",
+    telegram: "https://t.me/Roman_Jaoshvili",
     max: ""
   },
   palette: [
